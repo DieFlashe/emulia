@@ -16,6 +16,7 @@ Known `HWSubRevision` and `bootloaderVersion` from collected environments
 
  - FRITZ!Box Fon WLAN 7320<br>
    ProductID `Fritz_Box_7320`
+    * HWSubRevision `2` - bootloaderVersion: `1.972`
     * HWSubRevision `-` - bootloaderVersion: `1.1109`
 
  - FRITZ!Box 7330<br>
@@ -85,7 +86,7 @@ Known `HWSubRevision` and `bootloaderVersion` from collected environments
 
  - FRITZ!Box 6590 Cable<br>
    ProductID `Fritz_Box_HW220a`
-    * HWSubRevision `5` - bootloaderVersion: `1.3125`
+    * HWSubRevision `5` - bootloaderVersion: `1.3125` + `1.3561`
 
  - FRITZ!Box 7560<br>
    ProductID `Fritz_Box_HW221`
@@ -113,6 +114,10 @@ Known `HWSubRevision` and `bootloaderVersion` from collected environments
  - FRITZ!Box 7582<br>
    ProductID `Fritz_Box_HW228`
     * HWSubRevision `3` - bootloaderVersion: `1.3031`
+
+ - FRITZ!Powerline 1260E<br>
+   ProductID `Fritz_Box_HW229`
+    * HWSubRevision `2` - bootloaderVersion: `1.3628`
 
  - FRITZ!Box 6591 Cable<br>
    ProductID `Fritz_Box_HW233`
@@ -198,9 +203,13 @@ Known `HWSubRevision` and `bootloaderVersion` from collected environments
    ProductID `Fritz_Box_HW267`
     * HWSubRevision `1` - bootloaderVersion: `1.11534`
 
+ - FRITZ!Repeater 1200 AX<br>
+   ProductID `Fritz_Box_HW268`
+    * HWSubRevision `1` - bootloaderVersion: `1.12168`
+
  - FRITZ!Repeater 3000 AX<br>
    ProductID `Fritz_Box_HW270`
-    * HWSubRevision `4` - bootloaderVersion: `1.12852`
+    * HWSubRevision `4` - bootloaderVersion: `1.12164` + `1.12852`
 
  - FRITZ!Box 7510<br>
    ProductID `Fritz_Box_HW271`
@@ -211,6 +220,10 @@ Known `HWSubRevision` and `bootloaderVersion` from collected environments
    ProductID `Fritz_Box_HW272`
     * HWSubRevision `32` - bootloaderVersion: `1.12319`
     * HWSubRevision `62` - bootloaderVersion: `1.12319`
+
+ - FRITZ!Powerline 1240 AX<br>
+   ProductID `Fritz_Box_HW275`
+    * HWSubRevision `1` - bootloaderVersion: `1.13382`
 
  - FRITZ!Box 7520 B<br>
    ProductID `Fritz_Box_HW276`
@@ -253,4 +266,4 @@ Known `HWSubRevision` and `bootloaderVersion` from collected environments
  - FRITZ!Box 6360 Cable<br>
    ProductID `Fritz_Box_Puma`
     * HWSubRevision `1` - bootloaderVersion: `1.1381`
-    * HWSubRevision `2` - bootloaderVersion: `1.1381`
+    * HWSubRevision `2` - bootloaderVersion: `1.1381` + `1.964`
