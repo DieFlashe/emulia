@@ -1,0 +1,41 @@
+ftp__banner           ADAM2 FTP Server ready
+ftp__system           AVM EVA Version 1.3628 0x0 0x240D
+counter__reboot_major 0
+counter__reboot_minor 0
+counter__run_hours    0
+counter__run_days     0
+counter__run_mounths  0
+counter__run_years    0
+HWRevision            229
+HWSubRevision         2
+ProductID             Fritz_Box_HW229
+SerialNumber          123456789012345
+annex                 Ohne
+autoload              yes
+bootloaderVersion     1.3628
+firstfreeaddress      0x8817D008
+firmware_info         157.08.51
+firmware_version      avm
+flashsize             nor_size=0MB sflash_size=32768KB nand_size=0MB
+jffs2_size            16
+maca                  DC:15:C8:*
+macb                  DC:15:C8:*
+macwlan               DC:15:C8:*
+macwlan2              DC:15:C8:*
+macdsl                DC:15:C8:*
+memsize               0x10000000
+mtd0                  0x2000000,0x2000000
+mtd1                  0x220000,0x2000000
+mtd2                  0x0,0x120000
+mtd3                  0x120000,0x1A0000
+mtd4                  0x1A0000,0x220000
+my_ipaddress          192.168.178.1
+plc_dak_nmk           00:11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff-ff:ee:dd:cc:bb:aa:99:88:77:66:55:44:33:22:11:00
+prompt                Eva_AVM
+usb_board_mac         DC:15:C8:*
+usb_device_id         0x0000
+usb_device_name       USB DSL Device
+usb_manufacturer_name  AVM
+usb_revision_id       0x0000
+usb_rndis_mac         DC:15:C8:*
+wlan_key              12345678901234567890
